@@ -1,6 +1,6 @@
 # Movie Watchlist App
 
-A React-based movie search application that allows users to search for movies using the OMDB API and maintain a personal watchlist with persistent storage
+A React-based movie search application that allows users to search for movies using the OMDB API and maintain a personal watchlist with persistent storage.
 
 ## Features
 
